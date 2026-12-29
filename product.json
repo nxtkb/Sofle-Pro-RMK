@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "product": "Sofle Pro",
+  "model": 3,
+  "version": "0.0.1",
+  "boards": [
+    {
+      "id": "sofle",
+      "pcb": 1,
+      "wiring": "4×6+3",
+      "trackpads": []
+    }
+  ]
+}
